@@ -15,6 +15,8 @@ public class CDCServer {
 
 	public static Logger LOGGER = LoggerFactory.getLogger(CDCServer.MOD_NAME);
 
+	public static final TagKey<Block> COZY_SPOTS = TagKey.create(Registries.BLOCK, id("cozy_spots"));
+
 	public static ResourceLocation id(String path) {
 		return id(MOD_ID, path);
 	}

@@ -1,6 +1,7 @@
 package me.zipestudio.cdc.client;
 
 import me.zipestudio.cdc.CDCServer;
+import net.minecraft.client.Minecraft;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

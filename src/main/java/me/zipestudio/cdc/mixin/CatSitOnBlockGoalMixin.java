@@ -1,0 +1,37 @@
+package me.zipestudio.cdc.mixin;
+
+import me.zipestudio.cdc.CDCServer;
+import me.zipestudio.cdc.CozySpotOccupancy;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.entity.ai.goal.CatSitOnBlockGoal;
+import net.minecraft.world.level.LevelReader;
+import org.spongepowered.asm.mixin.Final;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
+//? if >=1.21.11 {
+/*import net.minecraft.world.entity.animal.feline.Cat;
+*///?} else {
+import net.minecraft.world.entity.animal.Cat;
+//?}
+
+@Mixin(CatSitOnBlockGoal.class)
+public class CatSitOnBlockGoalMixin {
+
+    @Shadow
+    @Final
+    private Cat cat;
+
+    @Inject(method = "isValidTarget", at = @At("RETURN"), cancellable = true)
+    private void cdc$allowCozySpots(LevelReader level, BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
+        if (cir.getReturnValue()) return;
+        if (!level.getBlockState(pos).is(CDCServer.COZY_SPOTS)) return;
+        if (!level.getBlockState(pos.above()).isAir()) return;
+        if (CozySpotOccupancy.isTaken(this.cat, pos)) return;
+        cir.setReturnValue(true);
+    }
+
+}

@@ -84,4 +84,6 @@ Yeah, you got it right. Just by advertising, you will support the mod and the cr
 
 !["Licensing" Title](https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/ZSlicensing.png?raw=true)
 
-### [See the original mod repository](https://github.com/ZipeStudio/cats-dont-care)
+The license terms for this project are defined in the [LICENSE](https://github.com/ZipeStudio/cats-dont-care/blob/master/LICENSE.md) file in the source repository. That file always takes precedence over any license shown anywhere else.
+
+### [View the source code](https://github.com/ZipeStudio/cats-dont-care)
