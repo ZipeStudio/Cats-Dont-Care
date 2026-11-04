@@ -25,7 +25,7 @@
           <a href="https://t.me/zipeleaf">
             <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/telegram.png?raw=true" title="Telegram channel">
           </a>
-          <a href="https://ko-fi.com/zipestudio/tip">
+          <a href="https://www.patreon.com/cw/ZipeStudio/membership">
             <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/support.png?raw=true" title="Support me (thx)">
           </a>
         </div>
@@ -39,7 +39,7 @@
 **Cats Don't Care** — Lets cats find cozy spots to sit and sleep around your world.
 
 ### Showcase
-![showcase](https://github.com/ZipeStudio/cats-dont-care/blob/master/img/showcase.png?raw=true)
+<img src="https://github.com/ZipeStudio/cats-dont-care/blob/master/assets/showcase.png?raw=true" width="100%" alt="showcase">
 
 !["Compatibility" Title](https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/ZScompatible.png?raw=true)
 
@@ -86,4 +86,4 @@ Yeah, you got it right. Just by advertising, you will support the mod and the cr
 
 The license terms for this project are defined in the [LICENSE](https://github.com/ZipeStudio/cats-dont-care/blob/master/LICENSE.md) file in the source repository. That file always takes precedence over any license shown anywhere else.
 
-### [View the source code](https://github.com/ZipeStudio/cats-dont-care)
+[**View the source code**](https://github.com/ZipeStudio/cats-dont-care)

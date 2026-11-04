@@ -1,11 +1,8 @@
 package me.zipestudio.cdc.mixin;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
-import me.zipestudio.cdc.CDCServer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.PathfinderMob;
-import net.minecraft.world.entity.ai.goal.CatLieOnBedGoal;
-import net.minecraft.world.entity.ai.goal.CatSitOnBlockGoal;
 import net.minecraft.world.entity.ai.goal.MoveToBlockGoal;
 import net.minecraft.world.level.block.CarpetBlock;
 import net.minecraft.world.level.block.state.BlockState;
@@ -15,10 +12,16 @@ import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 
 //? if >=1.21.11 {
-/*import net.minecraft.world.entity.animal.feline.Cat;
-*///?} else {
-import net.minecraft.world.entity.animal.Cat;
-//?}
+import net.minecraft.world.entity.animal.feline.Cat;
+//?} else {
+/*import net.minecraft.world.entity.animal.Cat;
+*///?}
+
+//? if >=26.3 {
+
+//?} else {
+/*import net.minecraft.world.entity.ai.goal.CatLieOnBedGoal;
+*///?}
 
 @Mixin(MoveToBlockGoal.class)
 public class MoveToBlockGoalMixin {

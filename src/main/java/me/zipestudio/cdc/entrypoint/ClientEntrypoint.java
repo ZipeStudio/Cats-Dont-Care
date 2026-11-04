@@ -2,7 +2,7 @@ package me.zipestudio.cdc.entrypoint;
 
 //? if fabric {
 
-/*import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.api.ClientModInitializer;
 import me.zipestudio.cdc.client.CDCClient;
 
 public class ClientEntrypoint implements ClientModInitializer {
@@ -13,15 +13,15 @@ public class ClientEntrypoint implements ClientModInitializer {
 	}
 }
 
-*///?} elif neoforge {
+//?} elif neoforge {
 
-/*import me.zipestudio.cdc.CDCServer;
+/*import me.zipestudio.cdc.CatsDontCare;
 import me.zipestudio.cdc.client.CDCClient;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
 
-	@Mod(value = CDCServer.MOD_ID, dist = Dist.CLIENT)
+@Mod(value = CatsDontCare.MOD_ID, dist = Dist.CLIENT)
 public class ClientEntrypoint {
 
 	public ClientEntrypoint(ModContainer container) {
@@ -32,7 +32,7 @@ public class ClientEntrypoint {
 
 *///?} elif forge {
 
-import me.zipestudio.cdc.client.CDCClient;
+/*import me.zipestudio.cdc.client.CDCClient;
 
 public class ClientEntrypoint {
 
@@ -42,4 +42,4 @@ public class ClientEntrypoint {
 
 }
 
-//?}
+*///?}

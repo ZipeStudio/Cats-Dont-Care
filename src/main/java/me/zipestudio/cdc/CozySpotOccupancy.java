@@ -7,10 +7,10 @@ import net.minecraft.world.phys.AABB;
 import java.util.List;
 
 //? if >=1.21.11 {
-/*import net.minecraft.world.entity.animal.feline.Cat;
-*///?} else {
-import net.minecraft.world.entity.animal.Cat;
-//?}
+import net.minecraft.world.entity.animal.feline.Cat;
+//?} else {
+/*import net.minecraft.world.entity.animal.Cat;
+*///?}
 
 public final class CozySpotOccupancy {
 

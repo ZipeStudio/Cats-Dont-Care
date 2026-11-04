@@ -2,46 +2,46 @@ package me.zipestudio.cdc.entrypoint;
 
 //? if fabric {
 
-/*import me.zipestudio.cdc.CDCServer;
+import me.zipestudio.cdc.CatsDontCare;
 import net.fabricmc.api.ModInitializer;
 
 public class CommonEntrypoint implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		CDCServer.onInitialize();
+		CatsDontCare.onInitialize();
 	}
 }
 
-*///?} elif neoforge {
+//?} elif neoforge {
 
-/*import me.zipestudio.cdc.CDCServer;
+/*import me.zipestudio.cdc.CatsDontCare;
 import net.neoforged.fml.common.Mod;
 
-@Mod(CDCServer.MOD_ID)
+@Mod(CatsDontCare.MOD_ID)
 public class CommonEntrypoint {
 
 	public CommonEntrypoint() {
-		CDCServer.onInitialize();
+		CatsDontCare.onInitialize();
 	}
 
 }
 
 *///?} elif forge {
 
-import me.zipestudio.cdc.CDCServer;
+/*import me.zipestudio.cdc.CatsDontCare;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.fml.common.Mod;
 
-@Mod(CDCServer.MOD_ID)
+@Mod(CatsDontCare.MOD_ID)
 public class CommonEntrypoint {
 
 	public CommonEntrypoint() {
-		CDCServer.onInitialize();
+		CatsDontCare.onInitialize();
 		DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> ClientEntrypoint::onInitializeClient);
 	}
 
 }
 
-//?}
+*///?}
