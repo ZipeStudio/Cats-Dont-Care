@@ -1,4 +1,4 @@
-package me.zipestudio.cdc.mixin;
+package me.zipestudio.catsdontcare.mixin;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import net.minecraft.core.BlockPos;

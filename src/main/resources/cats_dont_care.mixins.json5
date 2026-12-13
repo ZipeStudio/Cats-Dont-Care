@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "me.zipestudio.cdc.mixin",
+	"package": "me.zipestudio.catsdontcare.mixin",
 	"refmap": "${mod_id}.refmap.json",
 	"compatibilityLevel": "JAVA_${java}",
 	"mixins": [

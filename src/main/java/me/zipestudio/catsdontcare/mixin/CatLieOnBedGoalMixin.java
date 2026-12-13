@@ -1,7 +1,7 @@
-package me.zipestudio.cdc.mixin;
+package me.zipestudio.catsdontcare.mixin;
 
-import me.zipestudio.cdc.CatsDontCare;
-import me.zipestudio.cdc.CozySpotOccupancy;
+import me.zipestudio.catsdontcare.CatsDontCare;
+import me.zipestudio.catsdontcare.CozySpotOccupancy;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.LevelReader;
 import org.spongepowered.asm.mixin.Final;

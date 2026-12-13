@@ -1,4 +1,4 @@
-package me.zipestudio.cdc;
+package me.zipestudio.catsdontcare;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.*;

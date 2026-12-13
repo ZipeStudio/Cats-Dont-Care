@@ -1,8 +1,8 @@
-package me.zipestudio.cdc.entrypoint;
+package me.zipestudio.catsdontcare.entrypoint;
 
 //? if fabric {
 
-import me.zipestudio.cdc.CatsDontCare;
+import me.zipestudio.catsdontcare.CatsDontCare;
 import net.fabricmc.api.ModInitializer;
 
 public class CommonEntrypoint implements ModInitializer {
@@ -15,7 +15,7 @@ public class CommonEntrypoint implements ModInitializer {
 
 //?} elif neoforge {
 
-/*import me.zipestudio.cdc.CatsDontCare;
+/*import me.zipestudio.catsdontcare.CatsDontCare;
 import net.neoforged.fml.common.Mod;
 
 @Mod(CatsDontCare.MOD_ID)
@@ -29,7 +29,7 @@ public class CommonEntrypoint {
 
 *///?} elif forge {
 
-/*import me.zipestudio.cdc.CatsDontCare;
+/*import me.zipestudio.catsdontcare.CatsDontCare;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.fml.common.Mod;

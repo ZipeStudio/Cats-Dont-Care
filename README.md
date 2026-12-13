@@ -54,7 +54,8 @@ Compatibility blocks:
 
 You can add your own blocks for cats to sit and sleep on using a datapack.<br>
 Create the following file:
-`data/cats_dont_care/tags/block/cozy_spots.json`
+`data/cats_dont_care/tags/block/cozy_spots.json`<br>
+On 1.20.1, use `blocks` instead of `block`: `data/cats_dont_care/tags/blocks/cozy_spots.json`
 
 Example:
 <pre style="border-left:3px solid #4CAF50; padding:10px;"><code>{

@@ -1,6 +1,6 @@
-package me.zipestudio.cdc.client;
+package me.zipestudio.catsdontcare.client;
 
-import me.zipestudio.cdc.CatsDontCare;
+import me.zipestudio.catsdontcare.CatsDontCare;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

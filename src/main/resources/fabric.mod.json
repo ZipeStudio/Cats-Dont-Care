@@ -16,10 +16,10 @@
     "environment": "${fabric_trick_side}",
     "entrypoints": {
         "main": [
-	        "me.zipestudio.cdc.entrypoint.CommonEntrypoint"
+	        "me.zipestudio.catsdontcare.entrypoint.CommonEntrypoint"
         ],
         "client": [
-	        "me.zipestudio.cdc.entrypoint.ClientEntrypoint"
+	        "me.zipestudio.catsdontcare.entrypoint.ClientEntrypoint"
         ]
     },
     "depends": {
